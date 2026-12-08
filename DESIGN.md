@@ -1,0 +1,7 @@
+# Signal Unit Bench design
+
+User: researcher or scheduler maintainer reviewing whether signal-unit conversion changes a saved scheduling decision. Core flow: open case61, compare three unit readouts, choose reference conversion or range-gap policy, inspect arithmetic, export an evidence receipt. Cohort view filters actual cases and opens them; Methods explains source/version gaps and failures.
+
+Concept: three calibrated instrument channels measuring the same signal, with an executor rack beneath each readout. Pale mineral-blue work surface, ink-navy type, muted cobalt action accent, brass numericselection; no decorative gradients/cards. Asymmetric narrative/benchsplit and segmented instrument rail. TrebuchetMSdisplay/Verdanabody installedsystemfonts, no networkfonts or imagery. Controlsminimum44px, phonechannels stacked, tables become rows. NativeHTMLlabels, visiblefocus, hashboundpayload, invalidexportdisabled, fetchretry, queryreset, noautoplay. Case changes instant; unitfocus outline150ms respectsreducedmotion.
+
+Approaches considered: fullSparkclusterunfeasiblelocally; a generic paper dashboard would not test a research question; isolatedkernelunit audit yields bounded reproducible evidence and actionableunitcontract. User authorizes routine choices without designapproval. No users/reviews/performanceimprovement claimed. Selfcritique scoped only to actually rendered screens; no independentreviewer unlessactuallyobtained.

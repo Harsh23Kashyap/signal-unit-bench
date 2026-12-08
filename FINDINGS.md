@@ -1,0 +1,17 @@
+# Signal Unit Bench
+
+The raw SPADE–Graphene allocation kernel changed its conditional executor count across equivalent g/kg/mg representations in135/576 authored states. The effective allocation after admission changed in99/576. Admission itself agreed across units in576/576. Maximum allocation span7 executors. Example61: same75gCO2e/kWh, bounds50–150, gamma.5, P25,relativeimportance.25 gives13 executors in grams,19 in kilograms and12 in milligrams. All three admit. This is unit consistency evidence about a pinned decision kernel; it does not estimate carbon savings, makespan or job completion time.
+
+Reference-unit conversion had0/576allocation and effective disagreements and preserved the raw gram policy576/576. This is a unit contract, contingent on knowing the incoming unit, not an algorithmic performance gain. Range-gap normalization also had0/576disagreements, but changed gram allocation108/576states. FixedPcontrol was consistent and changed288/576 gram allocations. Thus consistency alone does not select a good scheduling policy. For a different physical dimension (e.g., power), conversion to carbon units is meaningless; range-gap is a changed policy requiring workload validation.
+
+Frozen cohort fullfactorial 576states:4ranges×4positions×4gamma×3P×3relativeimportances. Threeunits×4methods=6912receipts. No samples/CI/generalization. Conditional allocations include deferred states; effective allocations zero those states. These denominators are not interchangeable.
+
+Validation: independent Decimal60precision checker all6912receipts, allaggregates;1728isolatedsourceallocation andthreshold probes exactagreement;7 knownanswers,6plantedcorruptions rejected,1728method/state unit invariances,6912reorderedreceipts, byteidenticalsameenvironmentreplay. Float underflow is explicitly retained: exp(-500)positive versus exp(-1000)zero inbinary64 changesceil. No freshenvironment scientific rerun claimed until CI checks recorded.
+
+Firstrun used equivalent gamma*(U-L) threshold expression, introducing3boundary admission discrepancies. Corrected source operation order U-convex eliminates them; firstresult retained privately in analysis/first-run-study.json. The primary 135allocation count stayed unchanged. Firstknownanswer expected12forgap-1000,gamma.5,P25; correctedto13andaddedgap-2000 knownanswer12. No cohort/protocol/method endpoint changes or outcome-based tuning. Separate implementation-correction.md and known-answer-correction.md preserve details.
+
+Paper: Lechowicz etal., SPADE, OSDI2026. Reported prototype32.9%carbon reduction vsdefault with1.3%makespan increase;95thJCT+45.4%vsdefault. These are authors’ results, not our measurements. Fullpublished19pagepaper read; missing published appendices unavailable. Separate2025PCAPS/CAPpredecessor27 pages including appendices read, not treated as identical. SelectedMITsourcecommit46d3f0441279544e98b684f6bbf89347d5979bca.
+
+Next scientific question: fix an explicit unit contract in the full scheduler, then compare reference-unit and range-gap policies on matched workload traces, with carbon and tailJCT together. That experiment was not run here.
+
+Cohort clarification: the four position labels in the constant100–100range map to identical numeric inputs. The frozen576 records contain468 distinct numeric states;108duplicate records are kept in the primary denominator, with no post-outcome removal. These repeated constant-range controls have no unit discrepancies.
