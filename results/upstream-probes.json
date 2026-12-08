@@ -1,0 +1,10 @@
+{
+  "scope": "Isolated reviewed AST fragments only; not full agent, model, Spark, DAG or trace execution",
+  "upstream_commit": "46d3f0441279544e98b684f6bbf89347d5979bca",
+  "numpy": "2.4.4",
+  "allocation_probes": 1728,
+  "allocation_agreements": 1728,
+  "threshold_probes": 1728,
+  "exact_threshold_float_differences": [],
+  "admission_differences": []
+}

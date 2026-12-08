@@ -1,0 +1,15 @@
+{
+  "known_answers": 7,
+  "rejected_corruptions": [
+    "allocation",
+    "effective",
+    "threshold",
+    "duplicate",
+    "summary",
+    "gap"
+  ],
+  "reordered_receipts": 6912,
+  "method_state_unit_invariances": 1728,
+  "byte_identical_replay": true,
+  "result_sha256": "501f7062dec306cf980a0f75912c0d5a50fe7a4d241f9976e3a940f41fc1505a"
+}

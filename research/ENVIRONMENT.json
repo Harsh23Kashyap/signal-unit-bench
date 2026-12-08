@@ -1,0 +1,6 @@
+{
+  "python": "3.14.7 (main, Aug  5 2026, 10:29:49) [Clang 21.0.0 (clang-2100.1.1.101)]",
+  "platform": "macOS-26.6-arm64-arm-64bit-Mach-O",
+  "dependencies": "Python stdlib for study/checkers/build; NumPy2.4.4 only for optional isolated upstream probe",
+  "captured_at": "2026-12-08T02:21:27.232514+00:00"
+}
