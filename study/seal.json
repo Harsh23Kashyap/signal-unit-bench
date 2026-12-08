@@ -1,0 +1,9 @@
+{
+  "sealed_at": "2026-12-08T02:18:24.339518+00:00",
+  "before_scoring": true,
+  "sha256": {
+    "study/inputs.json": "9d50cd78495d945355d7ef126b933d2625c629d76d242f302b66bd6096c45fd7",
+    "study/PROTOCOL.md": "f59f2751f1f0a7e2ab8911944a7ba4dc2d8bcbcd559d16430fce7cb727c3f963",
+    "sources/upstream/simulator/agents/spade_graphene_agent.py": "4e5a2f18ae1e26c52a09b97698b654a25f674df3cc2731eef7db2f104008433d"
+  }
+}
